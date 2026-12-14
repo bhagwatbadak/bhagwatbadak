@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <!-- EDIT: replace with your real email address -->
-<a href="mailto:YOUR-EMAIL@gmail.com">
+<a href="bhagwatbadak23@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://github.com/bhagwatbadak">
@@ -121,7 +121,7 @@ I enjoy turning data into working products: machine learning models, IoT systems
 |---|---|
 | 🌾 **AgriSarthi AI** | Smart farm rover web dashboard (login, admin, soil moisture, temperature, water level, plant health, roller control) combined with YOLOv8 crop disease detection |
 | 📈 **AgriSense (CropYield AI)** | Crop yield prediction system using Random Forest and K-Means clustering, with a dark-themed Streamlit interface |
-| 🚗 **Vehico** | AI-powered automotive service marketplace for on-site vehicle breakdown repair |
+| 🚗 **Vehico-AI** | AI-powered automotive service marketplace for on-site vehicle breakdown repair |
 
 <br/>
 
