@@ -1,18 +1,4 @@
-<!--
-=====================================================================
-HOW THIS FILE WORKS (read this first, beginner friendly)
-=====================================================================
-1. This is a GitHub PROFILE README. GitHub shows it on your profile page
-   ONLY if it lives in a repository that has the SAME NAME as your
-   username:   github.com/bhagwatbadak/bhagwatbadak   (file: README.md)
-2. The file is written in Markdown (.md). Markdown also allows plain HTML
-   tags like <div> and <img>, which is why you see both styles here.
-3. Anything inside  <!-- ... -->  is a COMMENT. GitHub does not show it.
-   Comments are only notes for you. Safe to delete later.
-4. Search this file for the word  EDIT  to find every place where you
-   must put your own information.
-=====================================================================
--->
+
 
 <div align="center">
 <!--
