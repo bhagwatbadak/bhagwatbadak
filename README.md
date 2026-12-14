@@ -25,7 +25,7 @@ HOW THIS FILE WORKS (read this first, beginner friendly)
     desc=...                   -> the small line under the title
   The "|" symbol is written as it is; spaces are always %20.
 -->
-<img src="./assets/banner.svg" alt="Bhagwat Badak banner" width="100%"/>
+<img src="./banner.svg" alt="Bhagwat Badak banner" width="100%"/>
 
 <!--
   The animated typing line. Each sentence goes into  lines=  separated by
@@ -110,21 +110,21 @@ I enjoy turning data into working products: machine learning models, IoT systems
 <div align="center">
 
 <!--
-  These cards are image files stored in YOUR repo, in the assets/ folder.
-  src="./assets/xxx.svg" is a RELATIVE PATH: it means "the file xxx.svg
-  inside the assets folder next to this README". No outside website needed.
+  These cards are image files stored in YOUR repo, in the same folder as this README.
+  src="./xxx.svg" is a RELATIVE PATH: it means "the file xxx.svg
+  next to this README". No outside website needed.
   The link around each image (href) opens the project's GitHub repo.
   EDIT: make sure each href matches your real repository name.
 -->
 <a href="https://github.com/bhagwatbadak/AgriSarthi-AI">
-  <img src="./assets/project-agrisarthi.svg" alt="AgriSarthi-AI" width="480" />
+  <img src="./project-agrisarthi.svg" alt="AgriSarthi-AI" width="480" />
 </a>
 <a href="https://github.com/bhagwatbadak/AgriSense">
-  <img src="./assets/project-agrisense.svg" alt="AgriSense" width="480" />
+  <img src="./project-agrisense.svg" alt="AgriSense" width="480" />
 </a>
 <br/>
 <a href="https://github.com/bhagwatbadak/Vehico">
-  <img src="./assets/project-vehico.svg" alt="Vehico" width="480" />
+  <img src="./project-vehico.svg" alt="Vehico" width="480" />
 </a>
 
 </div>
@@ -173,6 +173,6 @@ I enjoy turning data into working products: machine learning models, IoT systems
 
 <img src="https://komarev.com/ghpvc/?username=bhagwatbadak&label=Profile%20Views&color=0f766e&style=flat" />
 
-<img src="./assets/footer.svg" alt="footer" width="100%"/>
+<img src="./footer.svg" alt="footer" width="100%"/>
 
 </div>
