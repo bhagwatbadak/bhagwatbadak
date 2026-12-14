@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170">
+  <rect width="480" height="170" rx="10" fill="#1a1b27"/>
+  <rect width="480" height="6" rx="3" fill="#7aa2f7"/>
+  <text x="24" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#7aa2f7">Vehico</text>
+  <text x="24" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#c9d1d9">AI-powered automotive service marketplace</text>
+  <text x="24" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#c9d1d9">for on-site vehicle breakdown repair</text>
+  <rect x="24" y="122" width="432" height="30" rx="15" fill="#24283b"/>
+  <text x="240" y="142" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="13" fill="#7aa2f7">AI | Marketplace | Web App</text>
+</svg>
