@@ -1,164 +1,82 @@
-
+<!--
+=====================================================================
+BEGINNER NOTES (GitHub hides everything inside these comment tags)
+=====================================================================
+1. Put this README.md in a PUBLIC repo named exactly like your username:
+   bhagwatbadak/bhagwatbadak   -> GitHub shows it on your profile page.
+2. The 7 image files (banner.svg, project-agrisarthi.svg,
+   project-agrisense.svg, project-vehico.svg, stack.svg, journey.svg,
+   footer.svg) must sit in the SAME folder as this README.
+   src="./banner.svg" means "banner.svg next to this README".
+3. Every image is wrapped in <a href="..."> so that clicking it opens
+   a link. <img> draws the picture, alt="..." is the text shown if the
+   picture fails to load (also read by screen readers).
+4. Search for the word  EDIT  to find what you must change.
+=====================================================================
+-->
 
 <div align="center">
-<!--
-  <div align="center"> centers everything inside it.
-  The <img> below uses capsule-render, a free service that draws a banner
-  from the URL. Parts of the URL are settings:
-    color=0:0f766e,100:14b8a6  -> gradient from dark teal to light teal
-    height=200                 -> banner height in pixels
-    text=Bhagwat%20Badak       -> the title (%20 means a space)
-    desc=...                   -> the small line under the title
-  The "|" symbol is written as it is; spaces are always %20.
--->
-<img src="./banner.svg" alt="Bhagwat Badak banner" width="100%"/>
 
-<!--
-  The animated typing line. Each sentence goes into  lines=  separated by
-  a semicolon (;).  %20 = space, %40 = @, %7C = |
--->
-<a href="https://github.com/bhagwatbadak">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=650&lines=Building+ML+models+%26+full-stack+apps;Data+Science+with+AI%2FML+Intern+%40+Codigix+Infotech;Computer+Engineering+%40+KJ+College+of+Engineering+(SPPU)" alt="Typing SVG" />
-</a>
+<img src="./banner.svg" alt="Bhagwat Badak, AI/ML, Data Science and Full Stack" width="100%"/>
 
 <br/>
 
-<!-- Contact badges (shields.io draws these small coloured buttons) -->
-<a href="https://www.linkedin.com/in/bhagwat-badak" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<!-- EDIT: replace with your real email address -->
-<a href="bhagwatbadak23@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/bhagwatbadak">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<!-- EDIT: replace YOUR-EMAIL@gmail.com with your real email -->
+<a href="https://www.linkedin.com/in/bhagwat-badak"><b>LinkedIn</b></a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<a href="https://github.com/bhagwatbadak"><b>GitHub</b></a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<a href="mailto:YOUR-EMAIL@gmail.com"><b>Email</b></a>
 
 </div>
 
 <br/>
 
-## 👋 About Me
+## 👋 Hello, I am Bhagwat
 
-I am a **B.E. Computer Engineering** student at **KJ College of Engineering and Management Research, Pune** (Savitribai Phule Pune University, expected graduation **2027**).
-I enjoy turning data into working products: machine learning models, IoT systems and web apps. I am preparing for roles in **AI/ML, Data Science and Full Stack Development**.
+I am a Computer Engineering student in Pune who likes turning messy real-world data into things that work: a farm rover that spots plant disease, a model that forecasts crop yield, and a marketplace that helps stranded drivers get repaired on the spot.
 
-<br/>
-
-## 💻 Tech Stack
-
-<div align="center">
-
-<!--
-  Badge URL pattern:
-  https://img.shields.io/badge/<Name>-<HexColour>?style=flat-square&logo=<logoName>&logoColor=white
-  To add a skill, copy one line and change Name, colour and logo.
--->
-
-**Languages**
-<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Web / Backend**
-<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Databases**
-<br/>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**AI / Data**
-<br/>
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Tools**
-<br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-</div>
+I am currently building toward roles in **AI/ML, Data Science and Full Stack Development**, and I learn best by building complete projects from data to deployment.
 
 <br/>
 
 ## 🚀 Featured Projects
 
+<!-- EDIT: each href must match your real repo name -->
 <div align="center">
 
-<!--
-  These cards are image files stored in YOUR repo, in the same folder as this README.
-  src="./xxx.svg" is a RELATIVE PATH: it means "the file xxx.svg
-  next to this README". No outside website needed.
-  The link around each image (href) opens the project's GitHub repo.
-  EDIT: make sure each href matches your real repository name.
--->
 <a href="https://github.com/bhagwatbadak/AgriSarthi-AI">
-  <img src="./project-agrisarthi.svg" alt="AgriSarthi-AI" width="480" />
+  <img src="./project-agrisarthi.svg" alt="AgriSarthi AI: smart farm rover with YOLOv8 crop disease detection" width="100%"/>
 </a>
+<br/><br/>
 <a href="https://github.com/bhagwatbadak/AgriSense">
-  <img src="./project-agrisense.svg" alt="AgriSense" width="480" />
+  <img src="./project-agrisense.svg" alt="AgriSense: crop yield prediction with K-Means and Random Forest" width="100%"/>
 </a>
-<br/>
+<br/><br/>
 <a href="https://github.com/bhagwatbadak/Vehico">
-  <img src="./project-vehico.svg" alt="Vehico" width="480" />
+  <img src="./project-vehico.svg" alt="Vehico: AI-powered automotive service marketplace" width="100%"/>
 </a>
 
 </div>
 
-<!-- A Markdown table: the first row is the header, the second row (---) is required. -->
-
-| Project | What it does |
-|---|---|
-| 🌾 **AgriSarthi AI** | Smart farm rover web dashboard (login, admin, soil moisture, temperature, water level, plant health, roller control) combined with YOLOv8 crop disease detection |
-| 📈 **AgriSense (CropYield AI)** | Crop yield prediction system using Random Forest and K-Means clustering, with a dark-themed Streamlit interface |
-| 🚗 **Vehico-AI** | AI-powered automotive service marketplace for on-site vehicle breakdown repair |
-
 <br/>
 
-## 🏆 Achievements and Experience
+## 🧰 Toolbox
 
 <div align="center">
-
-| | Item | Details |
-|:---:|---|---|
-| 🏅 | **National Level Hackathon: 1st Place** | SuperX IoT Smart Farming Roller |
-| 💼 | **Data Science with AI/ML Intern** | Codigix Infotech, Pimpri-Chinchwad, Pune (Apr 2026 to Sep 2026) |
-
+  <img src="./stack.svg" alt="Tech stack: Python, Java, JavaScript, SQL, FastAPI, Supabase, MySQL, PostgreSQL, Scikit-learn, Pandas, NumPy, Streamlit, YOLOv8, Git" width="100%"/>
 </div>
 
 <br/>
 
-## 📊 GitHub Stats
+## 🧭 Journey
 
 <div align="center">
-<!-- Every URL below uses  username=bhagwatbadak  : the only thing to change if your username changes -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bhagwatbadak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhagwatbadak&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bhagwatbadak&theme=tokyonight&hide_border=true" />
-
+  <img src="./journey.svg" alt="Education at KJ College of Engineering, data science internship at Codigix Infotech, national hackathon first place" width="100%"/>
 </div>
 
 <br/>
 
 <div align="center">
-
-🎓 *B.E. Computer Engineering, KJ College of Engineering and Management Research, Pune (Expected 2027)*
-
-<img src="https://komarev.com/ghpvc/?username=bhagwatbadak&label=Profile%20Views&color=0f766e&style=flat" />
-
-<img src="./footer.svg" alt="footer" width="100%"/>
-
+  <img src="./footer.svg" alt="Thanks for stopping by" width="100%"/>
 </div>
