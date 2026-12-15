@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./Banner.svg" alt="Bhagwat Badak, AI/ML, Data Science and Full Stack" width="100%"/>
+<img src="./banner.svg" alt="Bhagwat Badak, AI/ML, Data Science and Full Stack" width="100%"/>
 
 <br/>
 
