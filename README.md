@@ -1,23 +1,7 @@
-<!--
-=====================================================================
-BEGINNER NOTES (GitHub hides everything inside these comment tags)
-=====================================================================
-1. Put this README.md in a PUBLIC repo named exactly like your username:
-   bhagwatbadak/bhagwatbadak   -> GitHub shows it on your profile page.
-2. The 7 image files (banner.svg, project-agrisarthi.svg,
-   project-agrisense.svg, project-vehico.svg, stack.svg, journey.svg,
-   footer.svg) must sit in the SAME folder as this README.
-   src="./banner.svg" means "banner.svg next to this README".
-3. Every image is wrapped in <a href="..."> so that clicking it opens
-   a link. <img> draws the picture, alt="..." is the text shown if the
-   picture fails to load (also read by screen readers).
-4. Search for the word  EDIT  to find what you must change.
-=====================================================================
--->
 
 <div align="center">
 
-<img src="./banner.svg" alt="Bhagwat Badak, AI/ML, Data Science and Full Stack" width="100%"/>
+<img src="./Banner.svg" alt="Bhagwat Badak, AI/ML, Data Science and Full Stack" width="100%"/>
 
 <br/>
 
@@ -26,7 +10,7 @@ BEGINNER NOTES (GitHub hides everything inside these comment tags)
 &nbsp;&nbsp;|&nbsp;&nbsp;
 <a href="https://github.com/bhagwatbadak"><b>GitHub</b></a>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="mailto:YOUR-EMAIL@gmail.com"><b>Email</b></a>
+<a href="mailto:bhagwatbadak23@gmail.com"><b>Email</b></a>
 
 </div>
 
